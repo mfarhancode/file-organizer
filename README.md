@@ -34,8 +34,8 @@ Downloads/
 ├── Projects/
 │   ├── notes.pdf
 │   └── logo.png
-└── Music/
-    └── song.mp3
+└── Audio/
+    └── voice.mp3
 ```
 
 ### After
@@ -49,7 +49,7 @@ Downloads - Organized - 2026-07-13 20.15.30/
 │   ├── image.png
 │   └── logo.png
 └── mp3/
-    └── song.mp3
+    └── voice.mp3
 ```
 
 ---
